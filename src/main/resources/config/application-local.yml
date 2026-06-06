@@ -1,0 +1,9 @@
+spring:
+  mongodb:
+    uri: ${MONGODB_URI}
+
+service:
+  apiKey: ${API_KEY}
+
+server:
+  port: 8080
